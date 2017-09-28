@@ -1,4 +1,5 @@
-#Description#
+#Description#  
+
 The `Member` class is the parent class for any population member in the algorithm. Objects of this class are stored in the PopulationManager class.
 
 #Hierarchy#
