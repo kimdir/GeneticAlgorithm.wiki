@@ -1,0 +1,2 @@
+# Phase Description
+This phase eliminates the invalid members of the population based on the `isValid` flag of each member. The process is simple in that it looks at each member and counts the number that are removed to report to the Selection phase.
