@@ -16,4 +16,4 @@ Checks each member for invalid flags and counts the number of members to be remo
 Takes the total fitness of the population, assigns weighted breeding chances to each member, then selects enough pairs for Reproduction to satisfy population growth requirements.
 
 ## [Reproduction](https://github.com/kimdir/GeneticAlgorithm/wiki/Reproduction)
-Generates new members of the population based on genetic crossover. 
+Generates new members of the population based on genetic crossover. Members are created in pairs of two with crossover occurring so as to prevent parental cloning. Cycles back to Evaluation after member generation.
