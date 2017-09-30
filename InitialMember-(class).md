@@ -16,5 +16,7 @@ The `InitialMember` class composes the initial population of the algorithm. Thes
 
 # Class Functions  
 + `__init__()`: Initialization function. Uses the `Member` initialization function as its .
-+ `binaryEncode (value)`: Encodes the genome of the member into a binary string.
++ `binaryEncode(value)`: Encodes the genome of the member into a binary string.
++ `writeGenome(self)`: Iterates through components found in the `ComponentManager` and sends them to `writeChromosome`
++ `writeChromosome(target)`: Iterates through design variables of a component and uses `binaryEncode` to write the values to the component's (chromosome's) genome.
 
