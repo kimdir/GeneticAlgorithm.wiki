@@ -20,8 +20,9 @@
     + [FitnessEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/FitnessEvaluator-(class))
     + [FluidsEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/FluidsEvaluator-(class))
     + [MassEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/MassEvaluator-(class))
-    + [StressEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/StressEvaluator-(class)) 
     + [StrainEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/StrainEvaluator-(class))
+    + [StressEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/StressEvaluator-(class)) 
+
 ---
 + Managers
     + General Managers    
