@@ -5,11 +5,11 @@ The `Breeder` class is responsible for managing population growth requirements, 
 + Parent Classes
     + None
 + Children Classes
-    + InitialMember  
-    + ChildMember  
-
+    + None
 + Called By:  
-    + MemberFactory
+    + Population Manager
++ Stored in:
+    + Population Manager
 
 # Class Attributes  
 + Population Requirement Variables 
