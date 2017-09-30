@@ -14,13 +14,14 @@
     + [MemberFactory](https://github.com/kimdir/GeneticAlgorithm/wiki/MemberFactory-(factory))
 ---
 + [Evaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/Evaluator-(class))
+    + [AgeEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/AgeEvaluator-(class))
+    + [CostEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/CostEvaluator-(class))
+    + [DynamicsEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/DynamicsEvaluator-(class))
     + [FitnessEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/FitnessEvaluator-(class))
+    + [FluidsEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/FluidsEvaluator-(class))
+    + [MassEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/MassEvaluator-(class))
     + [StressEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/StressEvaluator-(class)) 
     + [StrainEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/StrainEvaluator-(class))
-    + [CostEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/CostEvaluator-(class))
-    + [MassEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/MassEvaluator-(class))
-    + [DynamicsEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/DynamicsEvaluator-(class))
-    + [FluidsEvaluator](https://github.com/kimdir/GeneticAlgorithm/wiki/FluidsEvaluator-(class))
 ---
 + Managers
     + General Managers    
