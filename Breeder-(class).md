@@ -25,7 +25,7 @@ The `Breeder` class is responsible for managing population growth requirements, 
     + `MemberFactory`: `MemberFactory()` - Factory that produces new members of the population.
 
 # Class Functions  
-+ `__init__(self,memID)`: Initialization function. Sets up initial values for population requirement mods, thresholds for breeding and initializes the `MemberFactory()`.
++ `__init__(self)`: Initialization function. Sets up initial values for population requirement mods, thresholds for breeding and initializes the `MemberFactory()`.
 + `refreshMods(self,StatManager)`: Updates population requirement mods based on current generation information and randomization.
 + `qualify(PopManager)`: Assigns breeding chances to all members based on total fitness supplied from `StatManager()`.
 + `match(roulette_list)`: Roulette-selects and returns members from the roulette list and ensures parents are not the same.
