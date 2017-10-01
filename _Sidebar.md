@@ -32,13 +32,13 @@
         + [PopulationManager](https://github.com/kimdir/GeneticAlgorithm/wiki/PopulationManager-(manager))
         + [StatisticsManager](https://github.com/kimdir/GeneticAlgorithm/wiki/EvaluatorManager-(manager))
     + Design Managers
-        + [ComponentManager](https://github.com/kimdir/GeneticAlgorithm/wiki/ComponentManager-(manager))
         + [AssemblyManager](https://github.com/kimdir/GeneticAlgorithm/wiki/AssemblyManager-(manager))
+        + [ComponentManager](https://github.com/kimdir/GeneticAlgorithm/wiki/ComponentManager-(manager))
         + [VarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/VarManager-(manager))
-            + [DesVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/DesVarManager-(manager))
             + [CalcVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/CalcVarManager-(manager))
-            + [StressVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/StressVarManager-(manager))
+            + [DesVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/DesVarManager-(manager))
             + [MiscVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/MiscVarManager-(manager))
+            + [StressVarManager](https://github.com/kimdir/GeneticAlgorithm/wiki/StressVarManager-(manager))
 ---
 + Component Classes
     + [GenericComponent](https://github.com/kimdir/GeneticAlgorithm/wiki/GenericComponent-(class))
