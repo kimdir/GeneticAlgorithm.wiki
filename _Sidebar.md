@@ -25,7 +25,8 @@
 
 ---
 + Managers
-    + General Managers    
+    + General Managers
+        + [GeneticAlgorithm](https://github.com/kimdir/GeneticAlgorithm/wiki/GeneticAlgorithm-(manager))   
         + [EvaluatorManager](https://github.com/kimdir/GeneticAlgorithm/wiki/EvaluatorManager-(manager))
         + [FileManager](https://github.com/kimdir/GeneticAlgorithm/wiki/FileManager-(manager))
         + [PatientManager](https://github.com/kimdir/GeneticAlgorithm/wiki/PatientManager-(manager))
