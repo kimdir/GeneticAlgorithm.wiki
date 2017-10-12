@@ -1,6 +1,6 @@
 # Description 
 
-The `DesVarManager` class manages the calculated variables for a component. These variables are calculated based off the design variables located in the [`DesVarManager`](https://github.com/kimdir/GeneticAlgorithm/wiki/DesVarManager-(manager)).
+The `CalcVarManager` class manages the calculated variables for a component. These variables are calculated based off the design variables located in the [`DesVarManager`](https://github.com/kimdir/GeneticAlgorithm/wiki/DesVarManager-(manager)).
 
 # Hierarchy
 + Parent Classes
